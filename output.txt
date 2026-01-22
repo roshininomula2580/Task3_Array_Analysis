@@ -1,0 +1,5 @@
+Sum: 73
+Average: 14.6
+Max: 30
+Min: 5
+Sorted Array: 5 8 10 20 30 
