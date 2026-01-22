@@ -1,4 +1,4 @@
-# Task 3 – Array Analysis (Java)
+# Task 5 – Array Analysis (Java)
 
 ## Description
 This Java console application performs basic data analysis using arrays.
